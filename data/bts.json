@@ -1,7 +1,7 @@
 {
   "albums": [
     {
-      "title": "MV Men nước mắt - Ôn Vĩnh Quang",
+      "title": "MV Men nước mắt – Ôn Vĩnh Quang",
       "images": [
         "/assets/uploads/z6807210018041_50df1fe2e2a424b38df11c2b35e73996.jpg",
         "/assets/uploads/0B97D680-3A79-440D-AD8C-4C0091BDB809-12779-000006187639EF15.jpg",
@@ -15,8 +15,8 @@
         "/assets/uploads/7219E5C7-0355-49CF-950E-1867A7F540F3-12779-00000618C194A3F2.jpg",
         "/assets/uploads/95CE751E-2CA4-4427-89F8-9E7212E13F84-12779-0000061977BDCE77.jpg"
       ],
-      "category": "CamOP - Video editor - Color Grading ",
-      "desc": "Tham gia vào quá trình quay - dựng MV"
+      "category": "Quay · Dựng · Chỉnh màu",
+      "desc": "MV"
     },
     {
       "title": "KOLS ME",
@@ -55,11 +55,11 @@
         "/assets/uploads/KOLS ME/548284100_122112580616989874_4905297230621226576_n.jpg",
         "/assets/uploads/KOLS ME/549482165_122112579782989874_6234204841106758207_n.jpg"
       ],
-      "category": "CamOP - Video editor - Color Grading ",
-      "desc": "Tham gia vào quá trình quay - dựng TVC"
+      "category": "Quay · Dựng · Chỉnh màu",
+      "desc": "TVC"
     },
     {
-      "title": "BẠCH NGỌC LIÊN - VŨNG TÀU",
+      "title": "Bạch Ngọc Liên – Vũng Tàu",
       "cover": "/assets/uploads/BNL VŨNG TÀU-38-1.jpg",
       "images": [
         "/assets/uploads/BNL - VŨNG TÀU/BNL VŨNG TÀU.jpg",
@@ -105,7 +105,8 @@
         "/assets/uploads/BNL VŨNG TÀU-50.jpg",
         "/assets/uploads/BNL VŨNG TÀU-47.jpg"
       ],
-      "category": "CAMOP -VIDEO EDITOR - COLORGRADING"
+      "category": "Quay · Dựng · Chỉnh màu",
+      "desc": ""
     }
   ]
 }

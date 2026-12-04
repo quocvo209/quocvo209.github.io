@@ -1,5 +1,5 @@
 {
-  "bulk_category": "Bạch Ngọc Liên Socials",
+  "bulk_category": "Reels/TikTok",
   "bulk_links": "https://youtube.com/shorts/nDxLwIrsmBw\nhttps://youtube.com/shorts/t8iHCtdz5jQ\nhttps://youtu.be/0reuSOw4Ui4\nhttps://youtube.com/shorts/Y_AMqh7OyXE\nhttps://youtube.com/shorts/TL96GDa2afM\nhttps://youtube.com/shorts/BWezgjSmPms\nhttps://youtube.com/shorts/ZiSByjxUDFw\nhttps://youtube.com/shorts/qeb4qdpkYPo\nhttps://youtube.com/shorts/aZQUD8DFKIw",
   "newest_first": false,
   "projects": [
@@ -10,28 +10,28 @@
       "thumbnail": "/assets/uploads/dchi va sdt.png"
     },
     {
-      "title": "Định vị niềng răng - NHA KHOA I-DENT",
+      "title": "Định vị niềng răng – Nha khoa I-Dent",
       "url": "https://youtu.be/O9uyMBMOFgU",
       "category": "TVC/MV"
     },
     {
-      "title": "Định vị niềng răng INVISALIGN - NHA KHOA I-DENT",
+      "title": "Niềng răng Invisalign – Nha khoa I-Dent",
       "url": "https://youtu.be/7d00JZPskFU",
       "category": "TVC/MV"
     },
     {
-      "title": "MV Men nước mắt - ÔN VĨNH QUANG",
+      "title": "MV Men nước mắt – Ôn Vĩnh Quang",
       "url": "https://youtu.be/5da2j6NCwiw",
       "category": "TVC/MV",
       "thumbnail": "/assets/uploads/poster creadit (1).png"
     },
     {
-      "title": "MV lyric BIẾT THÌ NÓI",
+      "title": "MV lyric Biết thì nói",
       "url": "https://youtu.be/DWD0jWMYXLQ",
       "category": "TVC/MV"
     },
     {
-      "title": " ĐỊNH VỊ NIỀNG RĂNG MẮC CÀI",
+      "title": "Định vị niềng răng mắc cài",
       "url": "https://youtu.be/ixIep-6A2sg",
       "category": "TVC/MV"
     }

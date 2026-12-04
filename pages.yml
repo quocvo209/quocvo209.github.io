@@ -42,6 +42,7 @@ content:
           - { name: image_name, label: Tên trên ảnh, type: string }
           - { name: image_role, label: Chức danh trên ảnh, type: string }
           - { name: image_location, label: Địa điểm trên ảnh, type: string }
+          - { name: software, label: Phần mềm sử dụng, type: string, description: "Viết cách nhau bằng dấu ·  ví dụ Premiere Pro · DaVinci Resolve" }
       - name: contact
         label: Liên hệ
         type: object
